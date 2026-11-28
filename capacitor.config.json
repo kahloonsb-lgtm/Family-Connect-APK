@@ -1,0 +1,10 @@
+
+{
+  "appId": "com.familyconnect.app",
+  "appName": "Family Connect",
+  "webDir": "www",
+  "server": {
+    "url": "https://family-connect-rose-ten.vercel.app",
+    "cleartext": false
+  }
+}
